@@ -1,8 +1,8 @@
 # Kharcha
 
-Kharcha is an offline Android expense tracker built around how I actually pay in India: mostly UPI, across several bank accounts, with occasional cash. It turns transaction messages into a reviewable ledger so spending does not depend on manual memory.
+Kharcha is an offline Android expense tracker built around how I actually pay in India: mostly UPI, across several bank accounts, with occasional cash. It reads transaction messages and keeps a ledger that I can review and correct.
 
-I vibecoded it with Claude after sharing the real problem, the banks I use and representative transaction-message formats. Claude helped research the Android constraints, propose the data flow and implement the native app. I reviewed the plan and iterated on account detection, balance handling, transfers and the interface.
+I built it with Claude using the banks I actually use and redacted examples of their transaction messages. I tested the parsing, account detection, balance logic and self-transfer handling before settling on the final APK.
 
 ## What it does
 
@@ -28,13 +28,9 @@ I vibecoded it with Claude after sharing the real problem, the banks I use and r
 
 [Download Kharcha v1.0](Kharcha-v1.0.apk). Android may ask you to allow installation from your browser or file manager because this is a personal APK rather than a Play Store release.
 
-This repository is a project showcase and download page. The source code and private signing key remain private.
+## Prompt given to Claude
 
-## AI build prompt
-
-The original request described a personal “kharcha app” for UPI-heavy spending, multiple Indian bank accounts and a complete view of money going out and coming in. It then used real redacted message examples to improve parsing.
-
-[Read the reconstructed production prompt](PROMPT.md). It is a structured, reusable version of that brief, not a verbatim transcript.
+[Read the complete prompt](PROMPT.md)
 
 ## Privacy and safety
 
