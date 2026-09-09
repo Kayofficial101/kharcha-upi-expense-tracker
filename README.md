@@ -23,7 +23,6 @@ I vibecoded it with Claude after sharing the real problem, the banks I use and r
 - Kotlin Serialization and Coroutines
 - Local JSON storage
 - Android SMS receiver/scanner and Notification Listener Service
-- Gradle 8.10.2 / Android Gradle Plugin 8.7.3
 
 ## Download the app
 
@@ -39,4 +38,4 @@ The original request described a personal “kharcha app” for UPI-heavy spendi
 
 ## Privacy and safety
 
-Kharcha processes sensitive financial notifications and messages locally. It has no internet permission and does not connect to a bank account. Users should inspect the code, build their own APK and grant SMS or notification access only if they understand those permissions. Parsed balances are estimates, not bank statements.
+Kharcha processes sensitive financial notifications and messages locally. It has no internet permission and does not connect to a bank account. Review the requested SMS and notification permissions before installing. Parsed balances are estimates, not bank statements.
