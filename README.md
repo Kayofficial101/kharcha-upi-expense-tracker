@@ -13,7 +13,7 @@ I built it with Claude using the banks I actually use and redacted examples of t
 - Pairs likely self-transfers so they are not counted as income or spending
 - Deduplicates transactions using UPI references and a time window
 - Sends uncertain transactions to review and learns merchant-category choices
-- Stores everything locally and requests no internet permission
+- Saves the ledger on the phone and requests no internet permission
 
 ## Tech stack
 
@@ -35,3 +35,5 @@ I built it with Claude using the banks I actually use and redacted examples of t
 ## Privacy and safety
 
 Kharcha processes sensitive financial notifications and messages locally. It has no internet permission and does not connect to a bank account. Review the requested SMS and notification permissions before installing. Parsed balances are estimates, not bank statements.
+
+The v1.0 APK allows Android system backups. If backups are enabled on your phone, Android may include Kharcha's app data. [How Android Auto Backup works](https://developer.android.com/identity/data/autobackup)
